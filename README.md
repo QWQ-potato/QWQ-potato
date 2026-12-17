@@ -10,7 +10,7 @@
 
 ### 🌱 About
 
-Backend · Data · Automation. I like building small tools that keep running on their own.
+Backend · Data · Automation.
 
 ### 🧰 Tech Stack
 
